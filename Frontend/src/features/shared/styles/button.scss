@@ -1,0 +1,28 @@
+.button{
+    background: linear-gradient(90deg, #16d9ff, #37ead9);
+    border: none;
+    color: #07111f;
+    padding-inline: 1rem;
+    padding-block: 0.75rem;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    outline: none;
+    font-size: 16px;
+    font-weight: 900;
+    border-radius: 0.5rem;
+    cursor: pointer;
+    box-shadow: 0 18px 32px rgba(22, 217, 255, 0.22);
+    transition: transform 0.18s ease, box-shadow 0.18s ease, filter 0.18s ease;
+}
+
+.button:hover{
+    filter: brightness(1.03);
+    transform: translateY(-1px);
+}
+
+.button:disabled{
+    cursor: wait;
+    opacity: 0.75;
+    transform: none;
+}
